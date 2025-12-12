@@ -1,9 +1,0 @@
-# Aprendiendo Git
-## Inicializar el repositorio
-
-```sh
-git init
-git commit
-
-
-```

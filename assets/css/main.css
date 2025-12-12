@@ -9,3 +9,12 @@
   font-variation-settings:
     "wdth" 100;
 }
+.container{
+    margin: 2rem 4rem;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+.col{
+    flex: 1 1 0;
+}
